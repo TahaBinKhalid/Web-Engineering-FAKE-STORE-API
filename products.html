@@ -1,0 +1,50 @@
+ <link rel="stylesheet" href="styles/main.css">
+<section class="products">
+    <div class="container">
+        <h2 class="section-title">All Products</h2>
+        <div class="product-filters">
+            <select id="categoryFilter" class="filter-select">
+                <option value="">All Categories</option>
+                <option value="electronics">Electronics</option>
+                <option value="jewelery">Jewelery</option>
+                <option value="men's clothing">Men's Clothing</option>
+                <option value="women's clothing">Women's Clothing</option>
+            </select>
+            <select id="sortBy" class="filter-select">
+                <option value="default">Default</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="name-asc">Name: A-Z</option>
+                <option value="name-desc">Name: Z-A</option>
+            </select>
+        </div>
+        <div class="product-grid" id="productGrid">
+            <!-- Products will be loaded here -->
+        </div>
+        <button id="loadMore" class="btn load-more">Load More</button>
+        
+        <!-- Product Modal -->
+        <div id="productModal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div class="modal-product-details">
+                    <div class="modal-product-image">
+                        <img id="modalProductImage" src="" alt="">
+                    </div>
+                    <div class="modal-product-info">
+                        <h2 id="modalProductTitle"></h2>
+                        <div class="price-rating">
+                            <span id="modalProductPrice" class="price"></span>
+                            <span id="modalProductRating" class="rating"></span>
+                        </div>
+                        <p id="modalProductCategory" class="category"></p>
+                        <p id="modalProductDescription" class="description"></p>
+                        <button class="btn add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script type="module" src="main.js"></script>
